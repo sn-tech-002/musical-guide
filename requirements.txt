@@ -1,0 +1,6 @@
+aiogram>=3.13,<4
+aiohttp>=3.9,<4
+asyncpg>=0.29
+beautifulsoup4>=4.12
+lxml>=5.0
+telethon>=1.36
